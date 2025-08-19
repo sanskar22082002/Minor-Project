@@ -1,0 +1,5 @@
+{
+    "query": "list all the important dates metioned and corresponding information point wise, do not add any extra information, use a consistent date formatting.",
+    "response": "Error: It seems you have not ingested any document first before querying!",
+    "references": []
+}

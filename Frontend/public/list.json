@@ -1,0 +1,67 @@
+[
+    {
+        "id":1,
+        "name":"Abhishek Kumar Rai",
+        "title":"North Eastern Hill University",
+        "price":0,
+        "category":"Free",
+        "image":"https://res.cloudinary.com/dqsd7cbfg/image/upload/v1741432654/Project/gtjip1zv5xctxnc4efqq.jpg "  
+    },
+    {
+        "id":2,
+        "name":"Abhi Nitnaware",
+        "title":"North Eastern Hill University",
+        "price":0,
+        "category":"Free",
+        "image":"https://res.cloudinary.com/dqsd7cbfg/image/upload/v1741432654/Project/doc5hyycdyablzd7wcrc.jpg "  
+    },
+    {
+        "id":3,
+        "name":"Sanskar Kashyap",
+        "title":"North Eastern Hill University",
+        "price":0,
+        "category":"Free",
+        "image":"https://res.cloudinary.com/dqsd7cbfg/image/upload/v1742069359/Sanskar_ivq9wc.jpg"  
+    },
+    {
+        "id":4,
+        "name":"Ujjwal Kumar",
+        "title":"North Eastern Hill University",
+        "price":0,
+        "category":"Free",
+        "image":"https://res.cloudinary.com/dqsd7cbfg/image/upload/v1741432654/Project/wv9hmhtsmz0a6p9gueyn.jpg "  
+    },
+    {
+        "id":5,
+        "name":"Lapyntngenlang Kharkrang",
+        "title":"North Eastern Hill University",
+        "price":0,
+        "category":"Free",
+        "image":"https://res.cloudinary.com/dqsd7cbfg/image/upload/v1742068841/lapen_rtxbbw.jpg "  
+    },
+    {
+        "id":6,
+        "name":"Story Book",
+        "title":"Lorem ipsum, dolor sit amet consectetur adipisicing elit.",
+        "price":450,
+        "category":"Paid",
+        "image":"https://as1.ftcdn.net/v2/jpg/04/96/48/42/1000_F_496484288_ywSmOsxXoUK8YY4fsh0O1IJiopbkzFmY.jpg"  
+    },
+    {
+        "id":7,
+        "name":"Story Book",
+        "title":"Lorem ipsum, dolor sit amet consectetur adipisicing elit.",
+        "price":300,
+        "category":"Paid",
+        "image":"https://as1.ftcdn.net/v2/jpg/04/96/48/42/1000_F_496484288_ywSmOsxXoUK8YY4fsh0O1IJiopbkzFmY.jpg"  
+    },
+    {
+        "id":8,
+        "name":"Story Book",
+        "title":"Lorem ipsum, dolor sit amet consectetur adipisicing elit.",
+        "price":200,
+        "category":"Paid",
+        "image":"https://as1.ftcdn.net/v2/jpg/04/96/48/42/1000_F_496484288_ywSmOsxXoUK8YY4fsh0O1IJiopbkzFmY.jpg"  
+    }
+
+]
